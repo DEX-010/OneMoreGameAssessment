@@ -121,7 +121,7 @@ class Blockchain {
     const rewardTx = new Transaction(null, miningRewardAddress, this.miningReward);
     this.pendingTransactions.push(rewardTx);
 
-    const block = new Block(
+    const block = new Block( 
       Date.now(),
       this.pendingTransactions,
       this.getLatestBlock().hash

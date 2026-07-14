@@ -1,0 +1,58 @@
+{
+  "chain": [
+    {
+      "timestamp": 1783823665934,
+      "transactions": [],
+      "previousHash": "0",
+      "nonce": 0,
+      "hash": "9d55634f330cf9783dae2eb9b24c58dad242b53a776f552749bfe0d32952671a"
+    },
+    {
+      "timestamp": 1783823666075,
+      "transactions": [
+        {
+          "fromAddress": "3056301006072a8648ce3d020106052b8104000a0342000427e53df13b170956ba94b8a91f8f25b646c44be8249c105d07b494bdd2bf0300785dde0f6ddf002bf7a310af6da5c8f717ac97e328010602e57a68a2ced80bfb",
+          "toAddress": "address2",
+          "amount": 100,
+          "timestamp": 1783823666042,
+          "signature": "3045022100bf2d4f696135afb332d74d4ee9a9fe9af4f45ddaaf90fad68d2452b178ead3ed022056e3a5a35aec571f56e2004bb6d7fb01cf5f58956c80244802bc12f4cb7e6431"
+        },
+        {
+          "fromAddress": "3056301006072a8648ce3d020106052b8104000a03420004573ec0f346d9407e1c41f26807d4f9d0237b8cac95dbffc79b138785855f58cacf23e714add74b32559de495a3807c66f5940a14c6d5a2fc3f70afd7a50079c5",
+          "toAddress": "address1",
+          "amount": 50,
+          "timestamp": 1783823666068,
+          "signature": "3044022037f0b8b871d5edd9c8562a8b902d7b177af4ec7c47aa8f8eadbca52578ea485d02205eb3f5694d7a494d8658ef8ba0d0f304a4ad04c858b7e9834df40764410f51ee"
+        },
+        {
+          "fromAddress": null,
+          "toAddress": "genesis-miner",
+          "amount": 100,
+          "timestamp": 1783823666075,
+          "signature": ""
+        }
+      ],
+      "previousHash": "9d55634f330cf9783dae2eb9b24c58dad242b53a776f552749bfe0d32952671a",
+      "nonce": 285,
+      "hash": "00494a057ad219f698820434f8bb9f7baebd7ce0a8a35032e754b82411ce8028"
+    },
+    {
+      "timestamp": 1783823701268,
+      "transactions": [
+        {
+          "fromAddress": null,
+          "toAddress": "miner1",
+          "amount": 100,
+          "timestamp": 1783823701268,
+          "signature": ""
+        }
+      ],
+      "previousHash": "00494a057ad219f698820434f8bb9f7baebd7ce0a8a35032e754b82411ce8028",
+      "nonce": 124,
+      "hash": "003963f77a98db505094e63946e876a41b11c79731d85cb049d35f05550bef36"
+    }
+  ],
+  "pendingTransactions": [],
+  "difficulty": 2,
+  "miningReward": 100
+}
