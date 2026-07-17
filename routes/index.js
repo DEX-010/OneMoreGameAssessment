@@ -5,6 +5,7 @@ const miningRoutes = require('./mining.routes');
 const balanceRoutes = require('./balance.routes');
 const statsRoutes = require('./stats.routes');
 const walletRoutes = require('./wallet.routes');
+const erc20Routes = require('./erc20.routes');
 
 const router = Router();
 
@@ -14,5 +15,6 @@ router.use('/mine', miningRoutes);
 router.use('/balance', balanceRoutes);
 router.use('/stats', statsRoutes);
 router.use('/wallets', walletRoutes);
+router.use('/erc20', erc20Routes);
 
 module.exports = router;
