@@ -103,7 +103,7 @@ DEPENDENCIES:
 │  /api/erc20/balance/:addr (GET)│
 │  /api/erc20/transfer (POST)    │
 └──────────┬──────────────────────┘
-           │ Uses ethers.js
+           │ Uses ether.js
 ┌──────────▼──────────────────────┐
 │  ERC-20 Service                 │
 │  services/erc20.service.js      │
